@@ -1,0 +1,10 @@
+[Unit]
+Description=Retry dependent services after an SSHFS mount failure
+After=network.target
+
+[Service]
+Type=oneshot
+ExecStart=/usr/bin/sleep 30
+# Replace these examples with all guarded services that should start together.
+ExecStartPost=/usr/bin/systemctl --no-block start example-app.service example-worker.service
+TimeoutStartSec=60

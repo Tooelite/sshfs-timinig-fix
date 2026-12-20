@@ -1,0 +1,2 @@
+# Example only. Adapt this single entry and add it to /etc/fstab once.
+backup@storage.example.com:/srv/data /mnt/remote-data fuse.sshfs rw,_netdev,noauto,nofail,allow_other,default_permissions,uid=1000,gid=1000,IdentityFile=/etc/ssh/sshfs_key,UserKnownHostsFile=/etc/ssh/sshfs_known_hosts,IdentitiesOnly=yes,StrictHostKeyChecking=yes,BatchMode=yes,ConnectTimeout=10,ServerAliveInterval=15,ServerAliveCountMax=3,nosuid,nodev,noexec,x-systemd.mount-timeout=30s 0 0
