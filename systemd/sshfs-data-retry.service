@@ -1,6 +1,8 @@
 [Unit]
 Description=Retry dependent services after an SSHFS mount failure
 After=network.target
+StartLimitIntervalSec=10min
+StartLimitBurst=3
 
 [Service]
 Type=oneshot

@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="104" height="22" role="img" aria-label="systemd 257">
+  <rect width="104" height="22" rx="4" fill="#115e59"/>
+  <path fill="#334155" d="M4 0H66V22H4Q0 22 0 18V4Q0 0 4 0"/>
+  <g fill="white" text-anchor="middle" font-family="Verdana,sans-serif" font-size="12">
+    <text x="33" y="15">systemd</text><text x="85" y="15">257</text>
+  </g>
+</svg>
